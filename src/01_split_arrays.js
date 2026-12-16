@@ -1,4 +1,4 @@
-const partitionBy = function (items, selectKey) {
+const partitionBy = (items, selectKey) => {
   const partition = [];
   let index = 0;
   while (index < items.length) {
